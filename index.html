@@ -1,0 +1,609 @@
+﻿<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>E-Book — Ketika Para Nabi Diuji, Mereka Tetap Taat</title>
+
+  <meta name="description" content="Isi e-book refleksi kisah Nabi & Rasul untuk hati yang lelah, dilengkapi bonus doa berdasarkan Al-Qur’an & Hadis (Arab + Latin + Terjemahan) dan renungan singkat." />
+  <meta name="robots" content="noindex,nofollow" />
+  <meta name="theme-color" content="#0B3A2E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg1:#f6fffb;
+      --bg2:#ffffff;
+      --ink:#0b1220;
+      --muted:#425466;
+      --line:rgba(11,58,46,.14);
+
+      --g1:#0b3a2e;
+      --g2:#0f5a45;
+      --accent:#12b981;
+
+      --card: rgba(255,255,255,.78);
+      --shadow: 0 18px 50px rgba(16, 24, 40, .10);
+      --shadow2: 0 10px 30px rgba(16, 24, 40, .08);
+
+      --radius:18px;
+      --radius2:24px;
+      --max:980px;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color:var(--ink);
+      background:
+        radial-gradient(1100px 560px at 12% 10%, rgba(18,185,129,.16), transparent 55%),
+        radial-gradient(960px 520px at 88% 12%, rgba(14,162,113,.12), transparent 55%),
+        linear-gradient(180deg, var(--bg1), var(--bg2));
+    }
+    a{color:inherit}
+    .wrap{max-width:var(--max); margin:0 auto; padding:26px 16px 70px}
+
+    .top{
+      display:flex; align-items:center; justify-content:space-between; gap:12px;
+      padding:10px 6px 14px;
+    }
+    .brand{
+      display:flex; align-items:center; gap:10px; text-decoration:none;
+      font-weight:900; letter-spacing:-.02em;
+    }
+    .logo{
+      width:38px; height:38px; border-radius:12px;
+      background: linear-gradient(135deg, var(--g1), var(--g2));
+      box-shadow: 0 10px 22px rgba(11,58,46,.22);
+      position:relative; overflow:hidden;
+    }
+    .logo:after{
+      content:"";
+      position:absolute; inset:-30%;
+      background: radial-gradient(circle at 30% 30%, rgba(255,255,255,.50), transparent 55%);
+      transform: rotate(18deg);
+    }
+    .brand small{
+      display:block; font-weight:600; color:var(--muted);
+      margin-top:2px; letter-spacing:0;
+    }
+
+    .badge{
+      font-size:12px;
+      font-weight:900;
+      padding:8px 10px;
+      border-radius:999px;
+      border:1px solid rgba(18,185,129,.20);
+      background: rgba(18,185,129,.10);
+      color:#0b3a2e;
+      white-space:nowrap;
+    }
+
+    .hero{
+      border:1px solid var(--line);
+      border-radius: var(--radius2);
+      background: linear-gradient(135deg, rgba(255,255,255,.86), rgba(255,255,255,.62));
+      box-shadow: var(--shadow);
+      padding:18px;
+    }
+    .pill{
+      display:inline-flex; align-items:center; gap:8px;
+      padding:8px 10px;
+      border-radius:999px;
+      border:1px solid rgba(18,185,129,.22);
+      background: rgba(18,185,129,.08);
+      color:#0b3a2e;
+      font-weight:900;
+      font-size:13px;
+      width:fit-content;
+    }
+    h1{
+      margin:10px 0 6px;
+      font-size: clamp(22px, 3.5vw, 36px);
+      line-height:1.12;
+      letter-spacing:-.03em;
+    }
+    .sub{
+      margin:0;
+      color:var(--muted);
+      line-height:1.75;
+      font-size:15px;
+      max-width: 70ch;
+    }
+    .notice{
+      margin-top:12px;
+      border-radius: 16px;
+      border:1px solid rgba(11,58,46,.14);
+      background: rgba(255,255,255,.70);
+      padding:12px 12px;
+      color: rgba(66,84,102,.92);
+      font-size: 12.5px;
+      line-height: 1.6;
+    }
+
+    .nav{
+      margin-top:14px;
+      display:flex; flex-wrap:wrap; gap:10px;
+    }
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center; gap:10px;
+      padding:10px 12px;
+      border-radius: 14px;
+      text-decoration:none;
+      border:1px solid rgba(11,58,46,.14);
+      background: rgba(255,255,255,.70);
+      box-shadow: var(--shadow2);
+      font-weight:800;
+      font-size: 13px;
+    }
+    .btn:hover{transform: translateY(-1px)}
+    .btn.primary{
+      background: linear-gradient(135deg, var(--g1), var(--g2));
+      color:#fff;
+      border:1px solid rgba(255,255,255,.18);
+    }
+
+    .sectionTitle{
+      margin-top:18px;
+      display:flex; align-items:flex-end; justify-content:space-between;
+      gap:12px; flex-wrap:wrap;
+    }
+    .sectionTitle h2{
+      margin:0;
+      font-size: 18px;
+      letter-spacing:-.02em;
+    }
+    .sectionTitle span{
+      color:var(--muted);
+      font-size: 13px;
+    }
+
+    .card{
+      margin-top:12px;
+      border-radius: var(--radius);
+      border:1px solid var(--line);
+      background: var(--card);
+      box-shadow: var(--shadow2);
+      padding:16px;
+    }
+    .card h3{
+      margin:0 0 10px;
+      font-size: 16px;
+      letter-spacing:-.01em;
+    }
+    .p{
+      margin:0 0 12px;
+      color: var(--muted);
+      line-height: 1.85;
+      font-size: 14.5px;
+    }
+    .p:last-child{margin-bottom:0}
+
+    .divider{
+      height:1px;
+      background: rgba(11,58,46,.12);
+      margin: 14px 0;
+    }
+
+    .callout{
+      margin-top:12px;
+      border-radius: 18px;
+      border:1px solid rgba(18,185,129,.22);
+      background: rgba(18,185,129,.10);
+      padding:14px;
+      color:#0b3a2e;
+    }
+    .callout b{display:block; margin-bottom:6px;}
+    .callout p{margin:0; color: rgba(11,58,46,.86); line-height:1.75; font-size:14px;}
+
+    .ref{
+      margin-top:10px;
+      display:grid;
+      grid-template-columns: 1fr;
+      gap:12px;
+    }
+    .dua{
+      border:1px solid rgba(11,58,46,.14);
+      background: rgba(255,255,255,.76);
+      border-radius: 18px;
+      padding:16px;
+    }
+    .duaTop{
+      display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap;
+      margin-bottom:10px; align-items:flex-start;
+    }
+    .duaTop b{font-size:14.5px;}
+    .src{
+      font-size:12px; font-weight:900;
+      color:#0b3a2e;
+      background: rgba(18,185,129,.10);
+      border:1px solid rgba(18,185,129,.18);
+      padding:6px 10px;
+      border-radius:999px;
+      white-space:nowrap;
+    }
+    .arab{
+      font-size:22px;
+      line-height:1.9;
+      text-align:right;
+      direction: rtl;
+      font-family: "Amiri", "Scheherazade New", serif;
+      color:#0b3a2e;
+      margin: 0 0 10px;
+    }
+    .latin{margin: 0 0 8px; color: var(--muted); font-size: 13.8px; line-height:1.65; font-style: italic;}
+    .arti{margin: 0 0 8px; color: #12212a; font-size: 14.5px; line-height:1.85;}
+    .renungan{
+      margin: 0;
+      color: var(--muted);
+      font-size: 13.8px;
+      line-height:1.85;
+      border-left: 3px solid rgba(18,185,129,.45);
+      padding-left: 12px;
+    }
+
+    footer{
+      margin-top:22px;
+      border-top: 1px solid rgba(11,58,46,.12);
+      padding-top:14px;
+      color: rgba(66,84,102,.92);
+      font-size: 12.5px;
+      line-height:1.7;
+      display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap;
+    }
+
+    @media (prefers-reduced-motion: reduce){
+      .btn:hover{transform:none}
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+
+    <header class="top">
+      <a class="brand" href="#">
+        <span class="logo" aria-hidden="true"></span>
+        <span>
+          RA Official
+          <small>Konten pembelian — akses pribadi</small>
+        </span>
+      </a>
+      <span class="badge">✅ Sudah Dibeli • Akses Penuh</span>
+    </header>
+
+    <section class="hero" aria-label="Judul">
+      <span class="pill">📖 Isi E-Book + Bonus Doa</span>
+      <h1>KETIKA PARA NABI DIUJI, MEREKA TETAP TAAT</h1>
+      <p class="sub"><b>Refleksi Kisah Nabi & Rasul untuk Hati yang Lelah</b></p>
+
+      <div class="notice">
+        Bacalah perlahan. Satu bagian per malam pun tidak apa-apa.  
+        Semoga halaman ini menjadi pengingat yang menenangkan, bukan beban yang memberatkan.
+      </div>
+
+      <nav class="nav" aria-label="Navigasi">
+        <a class="btn primary" href="#ebook">Mulai Baca E-Book</a>
+        <a class="btn" href="#bonus">Lompat ke Bonus Doa</a>
+      </nav>
+    </section>
+
+    <!-- ==================== EBOOK ==================== -->
+    <div class="sectionTitle" id="ebook">
+      <h2>1) E-Book Utama</h2>
+      <span>Refleksi ringkas • Menenangkan • Mudah dibaca</span>
+    </div>
+
+    <article class="card">
+      <h3>🌙 Pengantar</h3>
+      <p class="p">
+        Buku ini tidak ditulis untuk mereka yang merasa paling kuat.  
+        Ia ditulis untuk hati yang sedang lelah—namun masih ingin taat.
+      </p>
+      <p class="p">
+        Tidak semua lelah itu terlihat. Kadang yang melelahkan adalah menahan diri, menahan kecewa,
+        menahan sedih, dan menahan rindu pada ketenangan.
+      </p>
+      <p class="p">
+        Kisah para nabi bukan sekadar cerita masa lalu. Ia adalah pelajaran tentang bagaimana tetap berjalan
+        saat jalan terasa berat, dan bagaimana tetap berharap saat doa terasa lama dijawab.
+      </p>
+      <p class="p">
+        Bacalah perlahan. Satu bagian per malam pun tidak apa-apa.
+      </p>
+    </article>
+
+    <article class="card" id="adam">
+      <h3>1) Nabi Adam A.S — Tentang Kesalahan & Kembali</h3>
+      <p class="p">
+        Nabi Adam A.S pernah tergelincir. Namun yang membuat beliau mulia bukan karena tak pernah salah,
+        melainkan karena beliau <b>segera kembali</b>.
+      </p>
+      <p class="p">
+        Ada orang yang jatuh lalu hancur karena malu. Ada juga yang jatuh lalu bangkit karena sadar:
+        Allah tidak menunggu kita sempurna, Allah menunggu kita kembali.
+      </p>
+      <div class="callout">
+        <b>Hikmah untuk hari ini</b>
+        <p>Kesalahan bukan akhir. Yang paling berbahaya adalah ketika seseorang berhenti berharap pada ampunan Allah.</p>
+      </div>
+      <div class="divider"></div>
+      <p class="p"><b>Renungan malam</b><br>
+        Jika hari ini kamu merasa banyak kurangnya, jangan berhenti di rasa bersalah—lanjutkan ke pintu taubat.
+        Karena taubat adalah cara hati kembali pulang.
+      </p>
+    </article>
+
+    <article class="card" id="nuh">
+      <h3>2) Nabi Nuh A.S — Tentang Sabar yang Panjang</h3>
+      <p class="p">
+        Nabi Nuh A.S berdakwah sangat lama. Seringkali beliau menghadapi penolakan, ejekan, dan sepi.
+        Namun beliau tetap menyeru dengan sabar.
+      </p>
+      <p class="p">
+        Kadang kita lelah bukan karena capek fisik, tapi karena <b>hasil tidak kunjung terlihat</b>.
+      </p>
+      <div class="callout">
+        <b>Hikmah untuk hari ini</b>
+        <p>
+          Allah menilai keteguhan, bukan hanya hasil. Jika kamu melakukan kebaikan dan belum dipahami,
+          mungkin Allah sedang melatihmu menjadi hamba yang kuat.
+        </p>
+      </div>
+      <div class="divider"></div>
+      <p class="p"><b>Renungan malam</b><br>
+        Jangan ukur nilai perjuanganmu dari respon manusia. Bisa jadi yang kamu anggap “sepi”
+        justru sedang menjadi “pahala” yang paling sunyi—dan paling indah di sisi Allah.
+      </p>
+    </article>
+
+    <article class="card">
+      <h3>3) Nabi Ibrahim A.S — Tentang Ikhlas Melepaskan</h3>
+      <p class="p">
+        Nabi Ibrahim A.S diuji dengan hal yang sangat dekat dengan hati: keluarga, rasa aman, dan keinginan pribadi.
+        Namun beliau memilih taat.
+      </p>
+      <div class="callout">
+        <b>Hikmah untuk hari ini</b>
+        <p>Kadang yang paling berat bukan kehilangan—tetapi percaya bahwa Allah tahu yang terbaik.</p>
+      </div>
+      <div class="divider"></div>
+      <p class="p"><b>Renungan malam</b><br>
+        Apa yang kamu lepaskan karena Allah, tidak pernah benar-benar hilang.
+        Bisa jadi Allah menggantinya dengan yang lebih menenangkan.
+      </p>
+    </article>
+
+    <article class="card">
+      <h3>4) Nabi Ismail A.S — Tentang Taat Tanpa Banyak Tanya</h3>
+      <p class="p">
+        Ismail A.S masih muda, namun imannya matang. Ia taat bukan karena terpaksa,
+        tapi karena yakin bahwa Allah tidak pernah menzalimi hamba-Nya.
+      </p>
+      <div class="callout">
+        <b>Hikmah untuk hari ini</b>
+        <p>Ketaatan tertinggi adalah saat hati ikut ridha, bukan hanya tubuh yang bergerak.</p>
+      </div>
+      <div class="divider"></div>
+      <p class="p"><b>Renungan malam</b><br>
+        Tidak semua yang berat harus dilawan. Sebagian cukup diterima dengan iman,
+        lalu dijalani dengan sabar yang halus.
+      </p>
+    </article>
+
+    <article class="card">
+      <h3>5) Nabi Yusuf A.S — Tentang Sabar dalam Kesendirian</h3>
+      <p class="p">
+        Nabi Yusuf A.S mengalami fase yang sunyi: dikhianati, difitnah, dipenjara.
+        Namun beliau tetap menjaga akhlaknya.
+      </p>
+      <div class="callout">
+        <b>Hikmah untuk hari ini</b>
+        <p>Lingkungan boleh rusak, tapi hati tetap bisa bersih—selama kamu menjaga hubunganmu dengan Allah.</p>
+      </div>
+      <div class="divider"></div>
+      <p class="p"><b>Renungan malam</b><br>
+        Allah tidak pernah lupa tempat gelap di mana kamu bersabar sendirian.
+        Di sanalah seringkali pertolongan disiapkan.
+      </p>
+    </article>
+
+    <article class="card">
+      <h3>6) Nabi Ayyub A.S — Tentang Ujian Tanpa Batas</h3>
+      <p class="p">
+        Nabi Ayyub A.S diuji dengan sakit dan kehilangan. Namun lisannya tetap mengingat Allah.
+        Ia tidak menjadikan ujian sebagai alasan untuk menjauh.
+      </p>
+      <div class="callout">
+        <b>Hikmah untuk hari ini</b>
+        <p>Kesabaran bukan berarti tidak sakit. Kesabaran adalah tidak menyalahkan Allah.</p>
+      </div>
+      <div class="divider"></div>
+      <p class="p"><b>Renungan malam</b><br>
+        Jika kamu masih berdoa di tengah beratnya hidup, itu tanda imanmu masih hidup.
+        Dan iman yang hidup selalu punya jalan pulang.
+      </p>
+    </article>
+
+    <article class="card">
+      <h3>7) Nabi Musa A.S — Tentang Takut yang Diatasi Iman</h3>
+      <p class="p">
+        Nabi Musa A.S pernah takut, gentar, dan ragu. Namun Allah menuntunnya langkah demi langkah.
+      </p>
+      <div class="callout">
+        <b>Hikmah untuk hari ini</b>
+        <p>Takut bukan tanda lemah—selama kamu tetap melangkah.</p>
+      </div>
+      <div class="divider"></div>
+      <p class="p"><b>Renungan malam</b><br>
+        Allah tidak mencari yang sempurna. Allah mencari hamba yang mau bersandar,
+        meski gemetar.
+      </p>
+    </article>
+
+    <article class="card">
+      <h3>8) Nabi Dawud A.S — Tentang Syukur & Tangisan</h3>
+      <p class="p">
+        Nabi Dawud A.S kuat, namun hatinya lembut. Ia menangis dalam doa, bersujud dalam syukur.
+      </p>
+      <div class="callout">
+        <b>Hikmah untuk hari ini</b>
+        <p>Kekuatan sejati adalah hati yang tunduk.</p>
+      </div>
+      <div class="divider"></div>
+      <p class="p"><b>Renungan malam</b><br>
+        Tidak semua air mata tanda rapuh. Sebagian adalah cara hati membersihkan diri
+        agar tetap dekat dengan Allah.
+      </p>
+    </article>
+
+    <article class="card">
+      <h3>9) Nabi Sulaiman A.S — Tentang Nikmat & Rendah Hati</h3>
+      <p class="p">
+        Nabi Sulaiman A.S diberi nikmat yang besar. Namun beliau tetap rendah hati,
+        karena beliau tahu semua adalah titipan.
+      </p>
+      <div class="callout">
+        <b>Hikmah untuk hari ini</b>
+        <p>Nikmat bukan masalah—lupa bersyukur yang berbahaya.</p>
+      </div>
+      <div class="divider"></div>
+      <p class="p"><b>Renungan malam</b><br>
+        Apa pun yang kamu miliki hari ini, itu amanah.
+        Syukur adalah cara menjaga nikmat tetap berkah.
+      </p>
+    </article>
+
+    <article class="card">
+      <h3>10) Nabi Muhammad ﷺ — Tentang Bertahan dalam Cinta</h3>
+      <p class="p">
+        Nabi Muhammad ﷺ dicaci, disakiti, ditolak. Namun beliau tetap mendoakan.
+        Beliau tidak membalas keburukan dengan keburukan.
+      </p>
+      <div class="callout">
+        <b>Hikmah untuk hari ini</b>
+        <p>Cinta sejati tidak selalu dibalas—namun tetap memberi.</p>
+      </div>
+      <div class="divider"></div>
+      <p class="p"><b>Renungan malam</b><br>
+        Jika beliau bisa bersabar demi umatnya, maka kita pun bisa bersabar demi iman kita.
+        Pelan-pelan, tapi jangan berhenti.
+      </p>
+    </article>
+
+    <article class="card">
+      <h3>🌌 Penutup</h3>
+      <p class="p">
+        Jika hari ini kamu lelah, ingatlah: para nabi pun pernah letih.
+        Namun mereka tidak berhenti taat. Dari sanalah Allah meninggikan derajat mereka.
+      </p>
+      <p class="p">
+        Semoga halaman ini menemanimu di malam-malam sunyi yang penuh doa.
+      </p>
+    </article>
+
+    <!-- ==================== BONUS DOA ==================== -->
+    <div class="sectionTitle" id="bonus">
+      <h2>2) BONUS DOA BERDASARKAN AL-QUR’AN & HADIS</h2>
+      <span>Penutup untuk hati yang lelah namun ingin tetap taat</span>
+    </div>
+
+    <article class="card">
+      <h3>📌 Cara Pakai Bonus Ini</h3>
+      <p class="p">
+        Kamu bisa membaca doa setelah selesai satu refleksi, atau menjadikannya rutinitas sebelum tidur.
+        Bacalah perlahan, pahami maknanya, lalu sampaikan kepada Allah dengan hati yang jujur.
+      </p>
+    </article>
+
+    <section class="ref" aria-label="Daftar doa bonus">
+      <article class="dua">
+        <div class="duaTop">
+          <b>Doa Saat Hati Terasa Berat & Butuh Kekuatan</b>
+          <span class="src">QS. Al-Baqarah: 286</span>
+        </div>
+        <p class="arab">لَا يُكَلِّفُ ٱللَّهُ نَفْسًا إِلَّا وُسْعَهَا</p>
+        <p class="latin">Lā yukallifullāhu nafsan illā wus‘ahā.</p>
+        <p class="arti">Allah tidak membebani seseorang melainkan sesuai dengan kesanggupannya.</p>
+        <p class="renungan">Jika hari ini terasa berat, ingatlah: ujian ini datang karena kamu mampu menjalaninya, bukan karena kamu lemah.</p>
+      </article>
+
+      <article class="dua">
+        <div class="duaTop">
+          <b>Doa Saat Kesulitan Datang Bertubi-tubi</b>
+          <span class="src">QS. Al-Anbiyā’: 83</span>
+        </div>
+        <p class="arab">أَنِّي مَسَّنِيَ ٱلضُّرُّ وَأَنتَ أَرْحَمُ ٱلرَّٰحِمِينَ</p>
+        <p class="latin">Annī massaniyaḍ-ḍurru wa anta arḥamur-rāḥimīn.</p>
+        <p class="arti">Sesungguhnya aku telah ditimpa kesulitan, dan Engkau Maha Penyayang di antara semua penyayang.</p>
+        <p class="renungan">Mengadu kepada Allah bukan lemah. Itu tanda kamu masih percaya pada rahmat-Nya.</p>
+      </article>
+
+      <article class="dua">
+        <div class="duaTop">
+          <b>Doa Saat Merasa Sendirian & Sedih</b>
+          <span class="src">QS. At-Taubah: 40</span>
+        </div>
+        <p class="arab">لَا تَحْزَنْ إِنَّ ٱللَّهَ مَعَنَا</p>
+        <p class="latin">Lā taḥzan innallāha ma‘anā.</p>
+        <p class="arti">Jangan bersedih, sesungguhnya Allah bersama kita.</p>
+        <p class="renungan">Jika manusia pergi satu per satu, cukup Allah yang tinggal—dan itu sudah lebih dari cukup.</p>
+      </article>
+
+      <article class="dua">
+        <div class="duaTop">
+          <b>Doa Memohon Keteguhan Hati</b>
+          <span class="src">HR. Tirmidzi</span>
+        </div>
+        <p class="arab">يَا مُقَلِّبَ ٱلْقُلُوبِ ثَبِّتْ قَلْبِي عَلَىٰ دِينِكَ</p>
+        <p class="latin">Yā Muqallibal qulūb, thabbit qalbī ‘alā dīnik.</p>
+        <p class="arti">Wahai Dzat Yang Membolak-balikkan hati, tetapkanlah hatiku di atas agama-Mu.</p>
+        <p class="renungan">Saat hidup berubah-ubah, minta hati yang tetap stabil dalam iman.</p>
+      </article>
+
+      <article class="dua">
+        <div class="duaTop">
+          <b>Doa Memohon Kelapangan Dada & Kemudahan Urusan</b>
+          <span class="src">QS. Ṭāhā: 25–28</span>
+        </div>
+        <p class="arab">رَبِّ ٱشْرَحْ لِي صَدْرِي وَيَسِّرْ لِيٓ أَمْرِي وَٱحْلُلْ عُقْدَةً مِّن لِّسَانِي يَفْقَهُوا۟ قَوْلِي</p>
+        <p class="latin">Rabbi-shraḥ lī ṣadrī, wa yassir lī amrī, waḥlul ‘uqdatan min lisānī, yafqahū qawlī.</p>
+        <p class="arti">Ya Rabb, lapangkanlah dadaku, mudahkanlah urusanku, lepaskan kekakuan dari lisanku agar mereka memahami ucapanku.</p>
+        <p class="renungan">Kadang yang paling kita butuhkan bukan jawaban cepat—tapi dada yang lapang untuk menjalani.</p>
+      </article>
+
+      <article class="dua">
+        <div class="duaTop">
+          <b>Doa Sebelum Tidur</b>
+          <span class="src">HR. Bukhari & Muslim</span>
+        </div>
+        <p class="arab">بِاسْمِكَ ٱللَّهُمَّ أَمُوتُ وَأَحْيَا</p>
+        <p class="latin">Bismikallāhumma amūtu wa aḥyā.</p>
+        <p class="arti">Dengan nama-Mu ya Allah, aku mati dan aku hidup.</p>
+        <p class="renungan">Tidur adalah penyerahan diri kecil setiap malam. Bangun esok hari adalah rahmat baru.</p>
+      </article>
+    </section>
+
+    <article class="card">
+      <h3>🌙 Penutup Bonus</h3>
+      <p class="p">
+        Jika kamu membaca doa-doa ini dengan air mata, itu bukan tanda lemah.
+        Itu tanda hatimu masih hidup, dan masih ingin dekat dengan Allah.
+      </p>
+      <p class="p">
+        Istirahatlah. Besok, kita lanjutkan lagi dengan taat.
+      </p>
+    </article>
+
+    <footer>
+      <div><b>©</b> RA Official — Konten Akses Pembelian</div>
+      <div>Semoga Allah menenangkan hatimu dan meneguhkan imanmu. Aamiin.</div>
+    </footer>
+  </div>
+</body>
+</html>
